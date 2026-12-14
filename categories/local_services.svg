@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#ECFEFF"/>
+  <circle cx="200" cy="150" r="108" fill="#CFFAFE"/>
+  <rect x="48" y="232" width="304" height="14" rx="7" fill="#A5F3FC"/>
+  <!-- Technician Toolbox -->
+  <path d="M164 114 L164 96 C164 88 172 84 180 84 L220 84 C228 84 236 88 236 96 L236 114" fill="none" stroke="#0F172A" stroke-width="5" stroke-linecap="round"/>
+  <rect x="92" y="114" width="166" height="122" rx="14" fill="#0F766E" stroke="#134E4A" stroke-width="3"/>
+  <rect x="92" y="150" width="166" height="16" fill="#134E4A"/>
+  <rect x="136" y="144" width="24" height="24" rx="4" fill="#FBBF24" stroke="#78350F" stroke-width="2.5"/>
+  <rect x="190" y="144" width="24" height="24" rx="4" fill="#FBBF24" stroke="#78350F" stroke-width="2.5"/>
+  <!-- Open-End Wrench -->
+  <path d="M276 92 C264 92 256 102 258 114 L258 214 C258 224 266 232 276 232 C286 232 294 224 294 214 L294 114 C296 102 288 92 276 92 Z" fill="#94A3B8" stroke="#1E293B" stroke-width="3"/>
+  <circle cx="276" cy="108" r="7" fill="#ECFEFF" stroke="#1E293B" stroke-width="2.5"/>
+  <circle cx="276" cy="214" r="7" fill="#ECFEFF" stroke="#1E293B" stroke-width="2.5"/>
+  <!-- Measuring Tape Coil -->
+  <circle cx="316" cy="204" r="28" fill="#F59E0B" stroke="#78350F" stroke-width="3"/>
+  <circle cx="316" cy="204" r="10" fill="#FEF3C7" stroke="#78350F" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#F7FEE7"/>
+  <circle cx="200" cy="150" r="108" fill="#ECFCCB"/>
+  <rect x="44" y="232" width="312" height="14" rx="7" fill="#BEF264"/>
+  <!-- Seed & Fertilizer Sack -->
+  <path d="M90 124 L164 124 L172 228 C172 234 166 238 158 238 L96 238 C88 238 82 234 82 228 Z" fill="#FEF3C7" stroke="#365314" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M104 124 L98 106 L156 106 L150 124 Z" fill="#D9F99D" stroke="#365314" stroke-width="3"/>
+  <!-- Green Sprout on Sack -->
+  <path d="M127 198 L127 168" stroke="#15803D" stroke-width="4" stroke-linecap="round"/>
+  <path d="M127 174 C108 164 108 148 126 154 C132 156 128 170 127 174 Z" fill="#22C55E" stroke="#14532D" stroke-width="2.5"/>
+  <path d="M127 174 C146 164 146 148 128 154 C122 156 126 170 127 174 Z" fill="#16A34A" stroke="#14532D" stroke-width="2.5"/>
+  <!-- Tractor Silhouette -->
+  <rect x="196" y="138" width="100" height="48" rx="10" fill="#16A34A" stroke="#14532D" stroke-width="3"/>
+  <rect x="240" y="96" width="50" height="44" rx="8" fill="#22C55E" stroke="#14532D" stroke-width="3"/>
+  <rect x="250" y="106" width="30" height="24" rx="4" fill="#E0F2FE"/>
+  <rect x="208" y="106" width="10" height="32" rx="4" fill="#334155"/>
+  <!-- Tractor Wheels -->
+  <circle cx="272" cy="204" r="34" fill="#1E293B" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="272" cy="204" r="14" fill="#FACC15"/>
+  <circle cx="204" cy="214" r="22" fill="#1E293B" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="204" cy="214" r="9" fill="#FACC15"/>
+</svg>

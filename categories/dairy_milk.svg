@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#F0F9FF"/>
+  <circle cx="200" cy="150" r="108" fill="#E0F2FE"/>
+  <rect x="48" y="232" width="304" height="14" rx="7" fill="#BAE6FD"/>
+  <!-- Steel Milk Can -->
+  <rect x="92" y="114" width="84" height="122" rx="12" fill="#E2E8F0" stroke="#1E293B" stroke-width="3"/>
+  <path d="M104 114 L112 88 L156 88 L164 114 Z" fill="#CBD5E1" stroke="#1E293B" stroke-width="3"/>
+  <rect x="108" y="76" width="52" height="14" rx="5" fill="#94A3B8" stroke="#1E293B" stroke-width="3"/>
+  <rect x="108" y="148" width="52" height="28" rx="6" fill="#0284C7"/>
+  <!-- Glass Milk Bottle -->
+  <path d="M196 144 C196 130 206 120 208 98 L236 98 C238 120 248 130 248 144 L248 228 C248 234 244 238 238 238 L206 238 C200 238 196 234 196 228 Z" fill="#FFFFFF" stroke="#0369A1" stroke-width="3"/>
+  <rect x="204" y="86" width="36" height="14" rx="4" fill="#0F766E" stroke="#134E4A" stroke-width="2.5"/>
+  <rect x="204" y="168" width="36" height="24" rx="4" fill="#E0F2FE"/>
+  <!-- Terracotta Curd / Paneer Pot -->
+  <path d="M266 184 L328 184 C328 218 314 238 297 238 C280 238 266 218 266 184 Z" fill="#C26D4A" stroke="#5C2B18" stroke-width="3"/>
+  <ellipse cx="297" cy="184" rx="31" ry="9" fill="#FFFDF7" stroke="#5C2B18" stroke-width="3"/>
+  <!-- Paneer Cubes -->
+  <rect x="266" y="140" width="24" height="22" rx="4" fill="#FFFFFF" stroke="#0369A1" stroke-width="2.5"/>
+  <rect x="294" y="146" width="24" height="22" rx="4" fill="#FFFFFF" stroke="#0369A1" stroke-width="2.5"/>
+</svg>

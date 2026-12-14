@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#ECFDF5"/>
+  <circle cx="200" cy="150" r="108" fill="#D1FAE5"/>
+  <!-- Leafy greens -->
+  <path d="M134 150 C110 100 144 68 176 92 C192 104 186 138 176 156 Z" fill="#16A34A" stroke="#14532D" stroke-width="3"/>
+  <path d="M242 152 C230 104 266 72 292 98 C306 112 290 142 274 158 Z" fill="#15803D" stroke="#14532D" stroke-width="3"/>
+  <!-- Mango -->
+  <path d="M156 144 C156 106 212 96 224 128 C234 156 198 184 172 174 C158 168 156 156 156 144 Z" fill="#FBBF24" stroke="#78350F" stroke-width="3"/>
+  <path d="M196 106 C204 94 218 90 226 94" fill="none" stroke="#15803D" stroke-width="4" stroke-linecap="round"/>
+  <!-- Red Tomato -->
+  <circle cx="132" cy="146" r="28" fill="#EF4444" stroke="#7F1D1D" stroke-width="3"/>
+  <path d="M124 120 L132 128 L140 120 M132 114 L132 128" stroke="#15803D" stroke-width="3" stroke-linecap="round"/>
+  <!-- Eggplant / Brinjal -->
+  <path d="M236 122 C254 114 274 134 266 158 C258 180 232 182 224 164 C218 150 222 128 236 122 Z" fill="#7E22CE" stroke="#3B0764" stroke-width="3"/>
+  <!-- Woven Produce Basket -->
+  <path d="M84 156 L316 156 L292 238 C290 245 282 248 274 248 L126 248 C118 248 110 245 108 238 Z" fill="#D97706" stroke="#78350F" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="76" y="144" width="248" height="20" rx="10" fill="#F59E0B" stroke="#78350F" stroke-width="3"/>
+  <path d="M126 164 L138 248 M174 164 L178 248 M226 164 L222 248 M274 164 L262 248" stroke="#92400E" stroke-width="2.5"/>
+  <path d="M96 192 L304 192 M104 220 L296 220" stroke="#92400E" stroke-width="2.5"/>
+</svg>

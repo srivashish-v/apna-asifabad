@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#FEF2F2"/>
+  <circle cx="200" cy="150" r="108" fill="#FEE2E2"/>
+  <!-- Wooden Cutting Board -->
+  <rect x="70" y="138" width="260" height="106" rx="18" fill="#D99B66" stroke="#5C2B18" stroke-width="3"/>
+  <rect x="84" y="150" width="232" height="82" rx="12" fill="#E8B88A"/>
+  <circle cx="96" cy="191" r="8" fill="#FEF2F2" stroke="#5C2B18" stroke-width="2.5"/>
+  <!-- Fresh Chicken Drumstick -->
+  <path d="M126 196 C116 172 142 152 168 164 C186 172 204 180 218 184 C226 180 232 186 228 194 C232 202 224 208 216 202 C200 204 176 216 154 218 C136 220 130 208 126 196 Z" fill="#FCA5A5" stroke="#7F1D1D" stroke-width="3"/>
+  <ellipse cx="154" cy="188" rx="22" ry="14" fill="#EF4444" opacity="0.8"/>
+  <!-- Fresh Fish Cut -->
+  <path d="M210 144 C232 114 276 112 302 134 C290 156 266 172 232 168 L212 180 L218 160 Z" fill="#94A3B8" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="276" cy="134" r="4" fill="#0F172A"/>
+  <path d="M242 130 C248 140 248 150 242 158 M258 128 C264 138 264 148 258 156" stroke="#F8FAFC" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Fresh Herb & Lemon -->
+  <circle cx="276" cy="204" r="18" fill="#FDE047" stroke="#854D0E" stroke-width="2.5"/>
+  <path d="M262 204 L290 204 M276 190 L276 218" stroke="#FEF9C3" stroke-width="2"/>
+  <path d="M126 124 C132 104 152 96 164 110 C152 122 138 128 126 124 Z" fill="#16A34A" stroke="#14532D" stroke-width="2.5"/>
+</svg>

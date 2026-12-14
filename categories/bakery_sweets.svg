@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#FFF1F2"/>
+  <circle cx="200" cy="150" r="108" fill="#FFE4E6"/>
+  <rect x="52" y="232" width="296" height="14" rx="7" fill="#FDA4AF"/>
+  <!-- Cake Stand & Layered Cake -->
+  <path d="M148 232 L188 232 L180 206 L156 206 Z" fill="#F8FAFC" stroke="#881337" stroke-width="3"/>
+  <rect x="92" y="196" width="152" height="12" rx="6" fill="#FFFFFF" stroke="#881337" stroke-width="3"/>
+  <rect x="108" y="138" width="120" height="58" rx="10" fill="#FDE68A" stroke="#881337" stroke-width="3"/>
+  <!-- Frosting Drip -->
+  <path d="M108 138 L228 138 L228 158 C218 168 206 154 196 164 C184 172 174 156 162 164 C150 170 138 156 126 164 C116 168 108 158 108 158 Z" fill="#FB7185" stroke="#881337" stroke-width="2.5"/>
+  <circle cx="168" cy="122" r="11" fill="#E11D48" stroke="#881337" stroke-width="2.5"/>
+  <path d="M168 111 C172 100 182 96 188 98" fill="none" stroke="#15803D" stroke-width="3" stroke-linecap="round"/>
+  <!-- Indian Sweets Plate (Laddus) -->
+  <ellipse cx="286" cy="222" rx="52" ry="12" fill="#F8FAFC" stroke="#881337" stroke-width="3"/>
+  <circle cx="268" cy="206" r="16" fill="#F59E0B" stroke="#78350F" stroke-width="2.5"/>
+  <circle cx="304" cy="206" r="16" fill="#F59E0B" stroke="#78350F" stroke-width="2.5"/>
+  <circle cx="286" cy="184" r="16" fill="#FBBF24" stroke="#78350F" stroke-width="2.5"/>
+  <circle cx="286" cy="167" r="4" fill="#16A34A"/>
+</svg>

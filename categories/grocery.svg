@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#FEF7EC"/>
+  <circle cx="200" cy="155" r="108" fill="#FDE6C4"/>
+  <rect x="44" y="232" width="312" height="14" rx="7" fill="#E8C38E"/>
+  <!-- Rice/Flour Burlap Sack -->
+  <path d="M98 118 C96 106 112 96 132 96 C152 96 168 106 166 118 L174 226 C174 233 166 238 158 238 L106 238 C98 238 90 233 90 226 Z" fill="#D6A972" stroke="#5C3D1E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M114 96 L106 78 C118 82 146 82 158 78 L150 96 Z" fill="#C4935A" stroke="#5C3D1E" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="108" y="138" width="48" height="44" rx="8" fill="#FFFDF7" stroke="#5C3D1E" stroke-width="2.5"/>
+  <path d="M132 146 C126 154 126 168 132 174 C138 168 138 154 132 146 Z" fill="#D97706"/>
+  <!-- Cooking Oil Bottle -->
+  <rect x="192" y="114" width="54" height="124" rx="14" fill="#FBBF24" stroke="#5C3D1E" stroke-width="3"/>
+  <rect x="206" y="88" width="26" height="28" rx="4" fill="#F59E0B" stroke="#5C3D1E" stroke-width="3"/>
+  <rect x="203" y="76" width="32" height="14" rx="4" fill="#0F766E" stroke="#134E4A" stroke-width="2.5"/>
+  <rect x="200" y="148" width="38" height="44" rx="6" fill="#FFFBEB"/>
+  <circle cx="219" cy="170" r="10" fill="#D97706"/>
+  <!-- Spice & Dal Glass Jar -->
+  <rect x="262" y="138" width="58" height="100" rx="12" fill="#FFFFFF" stroke="#5C3D1E" stroke-width="3"/>
+  <path d="M266 178 L316 178 L316 226 C316 232 311 235 306 235 L276 235 C271 235 266 232 266 226 Z" fill="#EA580C"/>
+  <rect x="270" y="124" width="42" height="16" rx="5" fill="#0F766E" stroke="#134E4A" stroke-width="2.5"/>
+  <rect x="274" y="152" width="34" height="18" rx="4" fill="#FEF3C7"/>
+</svg>

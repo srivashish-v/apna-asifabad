@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#FFF7ED"/>
+  <circle cx="200" cy="152" r="108" fill="#FFEDD5"/>
+  <rect x="46" y="232" width="308" height="14" rx="7" fill="#FDBA74"/>
+  <!-- Steam curls -->
+  <path d="M168 82 C158 68 178 56 168 42" fill="none" stroke="#EA580C" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M200 76 C190 62 210 50 200 36" fill="none" stroke="#EA580C" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M232 82 C222 68 242 56 232 42" fill="none" stroke="#EA580C" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Biryani Handi Pot -->
+  <path d="M112 146 L288 146 C288 206 254 234 200 234 C146 234 112 206 112 146 Z" fill="#C2410C" stroke="#431407" stroke-width="3"/>
+  <path d="M126 172 L274 172" stroke="#FDBA74" stroke-width="3"/>
+  <!-- Handles -->
+  <path d="M112 152 C92 152 92 176 114 176" fill="none" stroke="#431407" stroke-width="4" stroke-linecap="round"/>
+  <path d="M288 152 C308 152 308 176 286 176" fill="none" stroke="#431407" stroke-width="4" stroke-linecap="round"/>
+  <!-- Saffron Rice & Lid Rim -->
+  <ellipse cx="200" cy="146" rx="88" ry="18" fill="#FEF3C7" stroke="#431407" stroke-width="3"/>
+  <path d="M138 142 C154 118 246 118 262 142 Z" fill="#FBBF24" stroke="#92400E" stroke-width="2.5"/>
+  <circle cx="182" cy="134" r="4" fill="#16A34A"/>
+  <circle cx="216" cy="136" r="4" fill="#DC2626"/>
+  <circle cx="200" cy="128" r="4" fill="#16A34A"/>
+  <!-- Chutney Bowl -->
+  <path d="M274 196 L336 196 C334 222 320 234 305 234 C290 234 276 222 274 196 Z" fill="#FFFFFF" stroke="#431407" stroke-width="3"/>
+  <ellipse cx="305" cy="196" rx="31" ry="8" fill="#22C55E" stroke="#14532D" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#FDF2F8"/>
+  <circle cx="200" cy="150" r="108" fill="#FCE7F3"/>
+  <rect x="52" y="232" width="296" height="14" rx="7" fill="#FBCFE8"/>
+  <!-- Botanical Leaves -->
+  <path d="M108 188 C82 146 96 102 128 112 C136 140 128 174 108 188 Z" fill="#10B981" stroke="#065F46" stroke-width="2.5"/>
+  <!-- Serum Dropper Bottle -->
+  <rect x="132" y="128" width="66" height="108" rx="14" fill="#F59E0B" stroke="#78350F" stroke-width="3"/>
+  <rect x="148" y="100" width="34" height="28" rx="4" fill="#FFFFFF" stroke="#78350F" stroke-width="3"/>
+  <path d="M156 100 L156 76 C156 68 174 68 174 76 L174 100 Z" fill="#1E293B"/>
+  <rect x="142" y="156" width="46" height="48" rx="6" fill="#FFFBEB"/>
+  <circle cx="165" cy="180" r="9" fill="#EC4899"/>
+  <!-- Face Cream Jar -->
+  <rect x="218" y="170" width="88" height="66" rx="12" fill="#FFFFFF" stroke="#831843" stroke-width="3"/>
+  <rect x="214" y="152" width="96" height="22" rx="8" fill="#EC4899" stroke="#831843" stroke-width="3"/>
+  <rect x="234" y="192" width="56" height="22" rx="6" fill="#FCE7F3"/>
+</svg>
